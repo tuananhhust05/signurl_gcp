@@ -1,0 +1,15 @@
+{
+  "name": "signurl-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "functions-framework --target=signUrlApp --port=5000",
+    "dev": "functions-framework --target=signUrlApp --port=5000"
+  },
+  "dependencies": {
+    "@google-cloud/functions-framework": "^4.0.0",
+    "@google-cloud/storage": "^7.11.2",
+    "express": "^4.19.2"
+  }
+}
